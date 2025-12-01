@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: rbot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: VERIFY_TOKEN
+        sync: false
+
