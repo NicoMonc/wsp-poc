@@ -1,0 +1,21 @@
+{
+  "name": "rbot",
+  "version": "1.0.0",
+  "description": "Webhook bot for receiving and processing webhook requests",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node app.js"
+  },
+  "keywords": [
+    "webhook",
+    "bot",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
+
