@@ -4,6 +4,10 @@ node_modules/
 # Environment variables
 .env
 
+# Token files
+token.js
+.token
+
 # Logs
 *.log
 npm-debug.log*

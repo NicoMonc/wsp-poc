@@ -11,6 +11,16 @@ app.use(express.json());
 const port = process.env.PORT || 3000;
 const verifyToken = process.env.VERIFY_TOKEN;
 
+// Validate that VERIFY_TOKEN is set
+if (!verifyToken) {
+  console.error('❌ ERROR: VERIFY_TOKEN no está configurado');
+  console.error('💡 Ejecuta: node token.js para generar un token');
+  console.error('💡 Luego configura: export VERIFY_TOKEN="tu_token"\n');
+  process.exit(1);
+}
+
+console.log('✅ VERIFY_TOKEN configurado correctamente');
+
 // Route for GET requests
 app.get('/', (req, res) => {
   const { 'hub.mode': mode, 'hub.challenge': challenge, 'hub.verify_token': token } = req.query;
